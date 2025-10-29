@@ -1,0 +1,375 @@
+databaseChangeLog:
+  - changeSet:
+      id: 003-insert-test-data
+      author: system
+      changes:
+        # Авторы
+        - insert:
+            tableName: authors
+            columns:
+              - column:
+                  name: first_name
+                  value: Ernest
+              - column:
+                  name: last_name
+                  value: Hemingway
+              - column:
+                  name: birth_date
+                  value: 1899-07-21
+              - column:
+                  name: nationality
+                  value: American
+              - column:
+                  name: biography
+                  value: Ernest Miller Hemingway was an American novelist, short-story writer, and journalist.
+        - insert:
+            tableName: authors
+            columns:
+              - column:
+                  name: first_name
+                  value: Fyodor
+              - column:
+                  name: last_name
+                  value: Dostoevsky
+              - column:
+                  name: birth_date
+                  value: 1821-11-11
+              - column:
+                  name: nationality
+                  value: Russian
+              - column:
+                  name: biography
+                  value: Russian novelist, short story writer, essayist and philosopher. His works explore human psychology in the troubled political, social, and spiritual atmospheres of 19th-century Russia.
+        - insert:
+            tableName: authors
+            columns:
+              - column:
+                  name: first_name
+                  value: Jane
+              - column:
+                  name: last_name
+                  value: Austen
+              - column:
+                  name: birth_date
+                  value: 1775-12-16
+              - column:
+                  name: nationality
+                  value: British
+              - column:
+                  name: biography
+                  value: English novelist known primarily for her six major novels, which interpret, critique and comment upon the British landed gentry at the end of the 18th century.
+        - insert:
+            tableName: authors
+            columns:
+              - column:
+                  name: first_name
+                  value: Gabriel
+              - column:
+                  name: last_name
+                  value: García Márquez
+              - column:
+                  name: birth_date
+                  value: 1927-03-06
+              - column:
+                  name: nationality
+                  value: Colombian
+              - column:
+                  name: biography
+                  value: Colombian novelist, short-story writer, screenwriter, and journalist, known affectionately as Gabo throughout Latin America. Considered one of the most significant authors of the 20th century.
+        - insert:
+            tableName: authors
+            columns:
+              - column:
+                  name: first_name
+                  value: Leo
+              - column:
+                  name: last_name
+                  value: Tolstoy
+              - column:
+                  name: birth_date
+                  value: 1828-09-09
+              - column:
+                  name: nationality
+                  value: Russian
+              - column:
+                  name: biography
+                  value: Russian writer who is regarded as one of the greatest authors of all time. He received multiple nominations for the Nobel Prize in Literature.
+
+        # Книги для Ernest Hemingway (id=1)
+        - insert:
+            tableName: books
+            columns:
+              - column:
+                  name: title
+                  value: The Old Man and the Sea
+              - column:
+                  name: isbn
+                  value: 9780684801223
+              - column:
+                  name: publication_date
+                  value: 1952-09-01
+              - column:
+                  name: genre
+                  value: Fiction
+              - column:
+                  name: description
+                  value: The story centers on an aging fisherman who engages in an epic battle to catch a giant marlin.
+              - column:
+                  name: page_count
+                  valueNumeric: 127
+              - column:
+                  name: author_id
+                  valueNumeric: 1
+        - insert:
+            tableName: books
+            columns:
+              - column:
+                  name: title
+                  value: A Farewell to Arms
+              - column:
+                  name: isbn
+                  value: 9780684801469
+              - column:
+                  name: publication_date
+                  value: 1929-09-27
+              - column:
+                  name: genre
+                  value: War Novel
+              - column:
+                  name: description
+                  value: A novel about a love affair between the expatriate Henry and an English nurse, Catherine Barkley.
+              - column:
+                  name: page_count
+                  valueNumeric: 355
+              - column:
+                  name: author_id
+                  valueNumeric: 1
+        - insert:
+            tableName: books
+            columns:
+              - column:
+                  name: title
+                  value: For Whom the Bell Tolls
+              - column:
+                  name: isbn
+                  value: 9780684803357
+              - column:
+                  name: publication_date
+                  value: 1940-10-21
+              - column:
+                  name: genre
+                  value: War Novel
+              - column:
+                  name: description
+                  value: The story of Robert Jordan, a young American volunteer attached to a Republican guerrilla unit during the Spanish Civil War.
+              - column:
+                  name: page_count
+                  valueNumeric: 471
+              - column:
+                  name: author_id
+                  valueNumeric: 1
+
+        # Книги для Fyodor Dostoevsky (id=2)
+        - insert:
+            tableName: books
+            columns:
+              - column:
+                  name: title
+                  value: Crime and Punishment
+              - column:
+                  name: isbn
+                  value: 9780143058144
+              - column:
+                  name: publication_date
+                  value: 1866-01-01
+              - column:
+                  name: genre
+                  value: Psychological Fiction
+              - column:
+                  name: description
+                  value: It focuses on the mental anguish and moral dilemmas of Rodion Raskolnikov, an impoverished ex-student who formulates a plan to kill an unscrupulous pawnbroker.
+              - column:
+                  name: page_count
+                  valueNumeric: 671
+              - column:
+                  name: author_id
+                  valueNumeric: 2
+        - insert:
+            tableName: books
+            columns:
+              - column:
+                  name: title
+                  value: The Brothers Karamazov
+              - column:
+                  name: isbn
+                  value: 9780374528379
+              - column:
+                  name: publication_date
+                  value: 1880-01-01
+              - column:
+                  name: genre
+                  value: Philosophical Fiction
+              - column:
+                  name: description
+                  value: A passionate philosophical novel set in 19th-century Russia, that enters deeply into the ethical debates of God, free will, and morality.
+              - column:
+                  name: page_count
+                  valueNumeric: 824
+              - column:
+                  name: author_id
+                  valueNumeric: 2
+
+        # Книги для Jane Austen (id=3)
+        - insert:
+            tableName: books
+            columns:
+              - column:
+                  name: title
+                  value: Pride and Prejudice
+              - column:
+                  name: isbn
+                  value: 9780141439518
+              - column:
+                  name: publication_date
+                  value: 1813-01-28
+              - column:
+                  name: genre
+                  value: Romance
+              - column:
+                  name: description
+                  value: A novel of manners following the character development of Elizabeth Bennet, who learns about the repercussions of hasty judgments.
+              - column:
+                  name: page_count
+                  valueNumeric: 432
+              - column:
+                  name: author_id
+                  valueNumeric: 3
+        - insert:
+            tableName: books
+            columns:
+              - column:
+                  name: title
+                  value: Sense and Sensibility
+              - column:
+                  name: isbn
+                  value: 9780141439662
+              - column:
+                  name: publication_date
+                  value: 1811-10-30
+              - column:
+                  name: genre
+                  value: Romance
+              - column:
+                  name: description
+                  value: The novel follows the three Dashwood sisters as they must move with their widowed mother from the estate on which they grew up.
+              - column:
+                  name: page_count
+                  valueNumeric: 409
+              - column:
+                  name: author_id
+                  valueNumeric: 3
+
+        # Книги для Gabriel García Márquez (id=4)
+        - insert:
+            tableName: books
+            columns:
+              - column:
+                  name: title
+                  value: One Hundred Years of Solitude
+              - column:
+                  name: isbn
+                  value: 9780060883287
+              - column:
+                  name: publication_date
+                  value: 1967-06-05
+              - column:
+                  name: genre
+                  value: Magical Realism
+              - column:
+                  name: description
+                  value: A landmark 1967 novel by Colombian author Gabriel García Márquez that tells the multi-generational story of the Buendía family.
+              - column:
+                  name: page_count
+                  valueNumeric: 417
+              - column:
+                  name: author_id
+                  valueNumeric: 4
+        - insert:
+            tableName: books
+            columns:
+              - column:
+                  name: title
+                  value: Love in the Time of Cholera
+              - column:
+                  name: isbn
+                  value: 9780307389732
+              - column:
+                  name: publication_date
+                  value: 1985-01-01
+              - column:
+                  name: genre
+                  value: Romance
+              - column:
+                  name: description
+                  value: A love story that follows two lovers, Florentino Ariza and Fermina Daza, over fifty years, as they reunite after Fermina's husband dies.
+              - column:
+                  name: page_count
+                  valueNumeric: 368
+              - column:
+                  name: author_id
+                  valueNumeric: 4
+
+        # Книги для Leo Tolstoy (id=5)
+        - insert:
+            tableName: books
+            columns:
+              - column:
+                  name: title
+                  value: War and Peace
+              - column:
+                  name: isbn
+                  value: 9780307266934
+              - column:
+                  name: publication_date
+                  value: 1869-01-01
+              - column:
+                  name: genre
+                  value: Historical Fiction
+              - column:
+                  name: description
+                  value: A novel that chronicles the French invasion of Russia and the impact of the Napoleonic era on Tsarist society through the stories of five Russian aristocratic families.
+              - column:
+                  name: page_count
+                  valueNumeric: 1296
+              - column:
+                  name: author_id
+                  valueNumeric: 5
+        - insert:
+            tableName: books
+            columns:
+              - column:
+                  name: title
+                  value: Anna Karenina
+              - column:
+                  name: isbn
+                  value: 9780143035008
+              - column:
+                  name: publication_date
+                  value: 1877-01-01
+              - column:
+                  name: genre
+                  value: Romance
+              - column:
+                  name: description
+                  value: A novel that tells parallel stories of an adulterous woman trapped in an unhappy marriage and a philosopher-landowner who works alongside the peasants.
+              - column:
+                  name: page_count
+                  valueNumeric: 964
+              - column:
+                  name: author_id
+                  valueNumeric: 5
+      rollback:
+        - delete:
+            tableName: books
+        - delete:
+            tableName: authors
